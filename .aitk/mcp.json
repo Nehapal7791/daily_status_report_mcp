@@ -1,0 +1,11 @@
+{
+    "servers": {
+        "local-server-dsr": {
+            "type": "sse",
+            "url": "http://localhost:3001/sse",
+            "env": {
+                "GITHUB_TOKEN": "${env:GITHUB_TOKEN}"
+            }
+        }
+    }
+}
