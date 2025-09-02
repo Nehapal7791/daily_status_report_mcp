@@ -1,9 +1,9 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
-import { GithubClient } from "./tools/github.js";
-import { safeRunCommand } from "./utils/terminal.js";
-import { gitLogSinceUntil, getRepoName } from "./utils/git.js";
-import { isGitRepository } from "./utils/terminal.js";
+import { GithubClient } from "./tools/github";
+import { safeRunCommand } from "./utils/terminal";
+import { gitLogSinceUntil, getRepoName } from "./utils/git";
+import { isGitRepository } from "./utils/terminal";
 
 const server = new McpServer({
   name: "dsr",

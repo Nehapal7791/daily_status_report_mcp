@@ -1,4 +1,4 @@
-import { safeRunCommand, isGitRepository } from './terminal.js';
+import { safeRunCommand, isGitRepository } from './terminal';
 
 export interface GitCommit {
   sha: string;
